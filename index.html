@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="assets/img/TTT Logo.png" type="image/x-icon">
+    <title>Tic Tac Toe</title>
+</head>
+
+<body>
+    <div class="parent h-screen flex items-center justify-center">
+        <div class="main grid grid-cols-3 h-110 w-110 gap-3 p-4 shadow-2xl">
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+            <div class="boxes h-32 w-32 rounded-4xl flex items-center justify-center text-6xl"></div>
+        </div>
+        <p class="absolute para font-bold text-xl mb-120"></p>
+        <button class="btn shadow-2xl absolute mt-130 font-bold w-40 h-12 text-xl rounded-full">New Game</button>
+        <div
+            class="Left-ScoreBoard flex flex-col justify-center items-center w-55 h-60 left-7 top-70 absolute shadow-2xl">
+            <button class="left-btn h-8 w-20 rounded-full mb-2">Rename</button>
+            <span class="Player-1 flex font-bold text-center text-2xl"> Player 1</span><span
+                class="font-bold text-2xl" id="score">SCORE</span>
+            <span id="L-Text" class="Score-Text text-7xl font-bold text-center">0</span>
+        </div>
+
+        <div
+            class="Right-ScoreBoard flex flex-col justify-center items-center w-55 h-60 right-7 top-70 absolute shadow-2xl">
+            <button class="right-btn h-8 w-20 rounded-full mb-2">Rename</button>
+            <span class="Player-2 flex font-bold text-center text-2xl"> Player 2</span><span
+                class="font-bold text-2xl" id="score">SCORE</span>
+            <span id="R-Text" class="Score-Text text-7xl font-bold text-center">0</span>
+        </div>
+
+        <script src="app.js"></script>
+</body>
+
+</html>

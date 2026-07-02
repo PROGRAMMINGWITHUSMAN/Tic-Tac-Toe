@@ -1,0 +1,225 @@
+@font-face {
+  font-family: "Mono";
+  src: url(assets/fonts/MonaSans-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+  background-color: #b51f1f;
+  /* overflow: hidden; */
+}
+
+.main {
+  background-color: #d9aa8a;
+  border-radius: 35px;
+}
+
+.boxes {
+  background-color: #9d3900;
+  color: white;
+  font-family: Mono;
+  cursor: pointer;
+}
+.para {
+  font-family: "Mono";
+  color: #ffe8e8;
+}
+button {
+  background-color: #ed650b;
+  color: #fff;
+  cursor: pointer;
+}
+
+.Left-ScoreBoard,
+.Right-ScoreBoard {
+  background-color: #ec6507;
+  border-radius: 0px 50px 50px 50px;
+}
+
+.Right-ScoreBoard {
+  border-radius: 50px 0px 50px 50px;
+}
+
+.Player-1,
+.Player-2 {
+  font-family: "Mono";
+}
+
+.Score-Text {
+  color: #fff;
+  font-family: "Mono";
+}
+
+.right-btn,
+.left-btn {
+  background-color: #9d3900;
+}
+
+@media (max-width: 943px) {
+  .para {
+    margin-top: 215px;
+  }
+  .main {
+    height: 400px;
+    width: 400px;
+    margin-top: 25vh;
+    margin-right: 20px;
+    margin-left: 20px;
+    /* gap: 15px; */
+  }
+
+  .boxes {
+    height: 120px;
+    width: 120px;
+    margin-top: -3px;
+    margin-left: -3px;
+    margin-bottom: -50px;
+    margin-right: -20px;
+  }
+
+  .Left-ScoreBoard {
+    height: 180px;
+    width: 160px;
+    position: absolute;
+    margin-left: 5px;
+    margin-top: -260px;
+  }
+  .Right-ScoreBoard {
+    height: 180px;
+    width: 160px;
+    position: absolute;
+    margin-right: 5px;
+    margin-top: -260px;
+  }
+  .btn {
+    margin-top: 92vh;
+  }
+  .left-btn,
+  .right-btn {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 433px) {
+  .main {
+    height: 330px;
+    width: 330px;
+    margin-top: 10vh;
+  }
+  .para{
+    margin-top: 180px;
+  }
+  .boxes {
+    height: 100px;
+    width: 100px;
+    margin-top: -3px;
+    margin-left: -3px;
+    margin-bottom: -50px;
+    margin-right: -20px;
+  }
+  .btn {
+    margin-top: 67vh;
+  }
+  .Left-ScoreBoard {
+    height: 160px;
+    width: 150px;
+    position: absolute;
+    margin-left: 5px;
+    margin-top: -260px;
+  }
+  .Right-ScoreBoard {
+    height: 160px;
+    width: 150px;
+    position: absolute;
+    margin-right: 5px;
+    margin-top: -260px;
+  }
+  .Player-1,
+  .Player-2 {
+    font-size: 20px;
+  }
+  #score,
+  #score {
+    font-size: 20px;
+  }
+  .L-Text,
+  .R-Text {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 375px) {
+  .para{
+    margin-top: 170px;
+  }
+  .Left-ScoreBoard {
+    height: 150px;
+    width: 140px;
+    position: absolute;
+    margin-left: 5px;
+    margin-top: -260px;
+  }
+  .Right-ScoreBoard {
+    height: 150px;
+    width: 140px;
+    position: absolute;
+    margin-right: 5px;
+    margin-top: -260px;
+  }
+  .Player-1,
+  .Player-2 {
+    font-size: 18px;
+  }
+  #score,
+  #score {
+    font-size: 18px;
+  }
+  #L-Text,
+  #R-Text {
+    font-size: 65px;
+  }
+  .main {
+    height: 300px;
+    width: 300px;
+    margin-top: 3.5vh;
+  }
+  .boxes {
+    height: 90px;
+    width: 90px;
+  }
+  .btn {
+    margin-top: 57vh;
+  }
+}
+
+@media (max-width: 348px) {
+  .Left-ScoreBoard {
+    height: 140px;
+    width: 130px;
+    position: absolute;
+    margin-left: 5px;
+    margin-top: -260px;
+  }
+  .Right-ScoreBoard {
+    height: 140px;
+    width: 130px;
+    position: absolute;
+    margin-right: 5px;
+    margin-top: -260px;
+  }
+  .Player-1,
+  .Player-2 {
+    font-size: 18px;
+  }
+  #score,
+  #score {
+    font-size: 18px;
+  }
+  #L-Text,
+  #R-Text {
+    font-size: 50px;
+  }
+  .boxes {
+    height: 85px;
+    width: 85px;
+  }
+}
